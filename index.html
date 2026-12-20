@@ -1,29 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
-    <!-- The red Chi Rho stays the same in light and dark browser tabs. -->
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%226 0 52 64%22 fill=%22%23b3261e%22%3E%3Cpath d=%22M27 6.5C29.2 6.4 30.9 5.1 32.1 3.5L33.3 4.3C32.7 7.6 32.7 10.6 32.7 14V54.5C32.7 57.7 33.8 59 37 59.7V60.7H25V59.7C28.3 59 29.3 57.6 29.3 54.5V12C29.3 9.2 28.8 7.7 27 7.5Z%22/%3E%3Cpath d=%22M31.2 7.1C36.3 3.6 40.9 4.6 44.1 8.8L48.6 15.2C46.3 21.4 40.4 25.2 31.2 26.4V23.9C38.4 23.2 43.2 20.2 45.1 15.7L41.6 10.2C39.3 7 36.1 6.9 32.1 9.4Z%22/%3E%3Cpath d=%22M11.5 24.8H19V25.8C17.1 25.8 16.8 26.4 18.2 27.5L47.8 51.8C49.2 53 50.6 53.9 53 54.2V55.2H45.2V54.2C47 54.2 47.1 53.6 45.7 52.4L16.3 28.4C14.8 27.1 13.5 26 11.5 25.8Z%22/%3E%3Cpath d=%22M45.6 24.8H52.1V25.8C50 26.2 48.8 27.3 47.4 28.5L18 52.5C16.8 53.5 17.1 54.2 19 54.2V55.2H11.5V54.2C14.1 53.9 15.3 53 16.9 51.7L45.7 27.8C47.3 26.5 47.3 26 45.6 25.8Z%22/%3E%3C/svg%3E"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content="0; url=https://cromo33.github.io/itinerarium/" />
     <title>Itinerarium</title>
     <script>
-      // Apply the persisted theme before first paint so nothing flashes in the wrong one.
-      try {
-        const t = JSON.parse(localStorage.getItem('hgis.ui.v1') || '{}')?.settings?.theme;
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch {}
+      location.replace('https://cromo33.github.io/itinerarium/' + location.search + location.hash);
     </script>
-    <script type="module" crossorigin src="/itinerarium-site/assets/index-B9QROrzv.js"></script>
-    <link rel="stylesheet" crossorigin href="/itinerarium-site/assets/index-C11K8mNh.css">
   </head>
   <body>
-    <div id="map"></div>
-    <main id="diagram" hidden></main>
-    <div id="hud"></div>
+    <p>Itinerarium has moved to <a href="https://cromo33.github.io/itinerarium/">its new address</a>.</p>
   </body>
 </html>
